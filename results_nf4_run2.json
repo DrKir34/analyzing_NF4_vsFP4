@@ -1,0 +1,33 @@
+{
+  "format": "NF4",
+  "model": "facebook/opt-1.3b",
+  "model_revision_commit": "3f5c25d0bc631cb57ac65913f76e22c2dfb61d62",
+  "dataset": "wikitext/wikitext-2-raw-v1:test",
+  "metrics": {
+    "perplexity": 14.263507673616765,
+    "perplexity_tokens": 199999,
+    "latency_ms_p50": 1748.2248475000688,
+    "latency_ms_mean": 1857.4294535333252,
+    "tokens_per_second": 34.456221138442146,
+    "requests_measured": 30,
+    "prompt_length_tokens": 128,
+    "new_tokens_per_request": 64,
+    "batch_size": 1,
+    "warmup_requests": 5,
+    "vram_model_loaded_allocated_gib": 0.8336715698242188,
+    "vram_peak_allocated_gib": 1.4208545684814453,
+    "vram_peak_reserved_gib": 1.73828125
+  },
+  "environment": {
+    "gpu": "Tesla T4",
+    "gpu_total_memory_gib": 14.56317138671875,
+    "cuda_runtime": "13.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.16.0",
+    "datasets": "5.0.1",
+    "compute_dtype": "float16",
+    "double_quant": false
+  }
+}
